@@ -1,7 +1,7 @@
 """Writes one single-line joke about robots taking over everyday life.
 
-The premise: the supermarket's robot checkout still has its one catchphrase,
-and the cashier it replaced still has a mug behind the counter.
+The chore is the bedtime story. The robot does it better, and the only person
+who notices is the one being read to.
 """
 import os
 import sys
@@ -9,8 +9,8 @@ from pathlib import Path
 
 LIMIT = 240
 
-SETUP = "The supermarket's robot checkout announced an unexpected item in the bagging area"
-TURN = "and it was Dale from register four, back for the coffee mug."
+SETUP = "The robot took over bedtime stories"
+TURN = "and last night my daughter asked it to do Daddy's voice, but interested."
 
 
 def joke() -> str:

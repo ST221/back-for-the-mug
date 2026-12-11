@@ -6,7 +6,7 @@
 
 The robots moved in, in one line:
 
-> The supermarket's robot checkout announced an unexpected item in the bagging area, and it was Dale from register four, back for the coffee mug.
+> The robot took over bedtime stories, and last night my daughter asked it to do Daddy's voice, but interested.
 
 ## Run
 
